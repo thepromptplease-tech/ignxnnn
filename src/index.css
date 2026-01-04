@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #c60000;
+  --color-brand-wine: #9D0208;
+  --color-brand-orange: #FF9F1C;
+  --color-brand-orangeLight: #FFBF69;
+  --color-brand-beige: #FDFBF7;
+  --color-brand-black: #0F0F0F;
+  --color-brand-gray: #F3F4F6;
+
+  --font-sans: 'Lato', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-hero: 'Playfair Display', serif;
+}
+
+/* Custom styles */
+body {
+  background-color: #FDFBF7;
+  color: #0F0F0F;
+  font-family: 'Lato', sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-hero {
+  font-family: 'Playfair Display', serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Carousel Styles */
+.perspective-1000 {
+  perspective: 1200px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.animate-spin-y {
+  animation: spin-y 40s linear infinite;
+}
+
+.animate-spin-y:hover {
+  animation-play-state: paused;
+}
+
+@keyframes spin-y {
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(-360deg);
+  }
+}
